@@ -66,3 +66,20 @@ h1 {
     font-size: 20px;
     font-weight: bold;
 }
+
+#barre-conteneur {
+  width: 100%;
+  height: 12px;
+  background-color: #dddddd;
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 15px 0;
+}
+
+#barre-progression {
+  width: 0%;
+  height: 100%;
+  background-color: #28a745;
+  border-radius: 10px;
+  transition: width 0.4s ease;
+}
