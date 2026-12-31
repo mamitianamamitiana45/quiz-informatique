@@ -311,6 +311,34 @@ function verifier(index) {
   if (numero < questions.length - 1) {
     document.getElementById("suivant").hidden = false;
   } else {
-    termi
+    terminer();
+  }
+}
 
-  points = 0;
+function questionSuivante() {
+  numero++;
+  afficherQuestion();
+}
+
+function terminer() {
+  arreterChronometre();
+
+  document.getElementById("barre-progression").style.width = "100%";
+
+  document.getElementById("progression").textContent = "Quiz terminé !";
+
+  document.getElementById("temps").textContent = "";
+
+  document.getElementById("question").textContent = "Félicitations !";
+
+  document.getElementById("choix").innerHTML = "";
+
+  document.getElementById("message").textContent =
+    "Tu as obtenu " + points + " sur " + questions.length;
+
+  document.getElementById("suivant").hidden = true;
+
+  document.getElementById("recommencer").hidden = false;
+}
+
+demarrer();
