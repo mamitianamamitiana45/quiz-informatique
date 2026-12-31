@@ -1,0 +1,68 @@
+body {
+    background: linear-gradient(135deg, #1565C0, #7B1FA2);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.carte {
+    background: white;
+    max-width: 500px;
+    margin: auto;
+    padding: 25px;
+    border-radius: 20px;
+}
+
+h1 {
+    color: #1565C0;
+}
+
+#progression {
+    color: #777;
+    font-size: 16px;
+}
+
+#question {
+    font-size: 22px;
+    font-weight: bold;
+    margin: 25px 0;
+}
+
+.reponse {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    margin: 10px 0;
+    background: #1565C0;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+.reponse:disabled {
+    opacity: 0.7;
+}
+
+#message {
+    font-size: 18px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+#suivant,
+#recommencer {
+    background: #7B1FA2;
+    color: white;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+#score {
+    color: #1565C0;
+    font-size: 20px;
+    font-weight: bold;
+}
